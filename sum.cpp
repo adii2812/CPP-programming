@@ -2,10 +2,9 @@
 using namespace std;
 int main()
 {
-int a,b,c;
-cout<<"Enter two numbers";
-cin>>a>>b;
-c=a+b;
-cout<<"sum="<<c;
-return0;
+int a,b,sum;
+a= 5;
+b= 7;
+sum= a+b;
+cout<< sum;
 }

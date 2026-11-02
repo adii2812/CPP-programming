@@ -6,6 +6,7 @@ int a;
 float pie=3.14;
 cout<< "enter the radius";
 cin>>a;
-cout<<"area="<< pie*a*a;
-cout<<"circumference"<<2*pie*a;
+cout<< "area="<< pie*a*a;
+cout<< "circumference="<<2*pie*a;
 }
+
